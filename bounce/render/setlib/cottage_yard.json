@@ -1,0 +1,10 @@
+{
+  "use": "grandma's cottage from outside, front yard, a house that breaks, small house, garden",
+  "look": "day",
+  "surface": "grass",
+  "ambience": null,
+  "stage": [-26, 9, 26, 36],
+  "regions": [[[-2.2, 8, 2.2, 38], "concrete"], [[-200, 38, 200, 50], "concrete"]],
+  "lanes": [],
+  "spots": []
+}

@@ -1,0 +1,935 @@
+{
+ "style": 2,
+ "huss": false,
+ "cast": {
+  "hero": "jax",
+  "grandma": "grandma",
+  "mia": "mia",
+  "ben": "ben"
+ },
+ "beats": [
+  {
+   "text": "In this town, every cookie makes you bigger. I ate one.",
+   "set": "grandma_kitchen",
+   "place": {
+    "hero": [
+     0,
+     -1,
+     10
+    ]
+   },
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "jar",
+     "on": "table",
+     "x": 3.2,
+     "y": -5.4
+    },
+    {
+     "prop": "cookie_plate",
+     "name": "cookies",
+     "on": "table",
+     "x": -0.6,
+     "y": -5.2
+    }
+   ],
+   "do": [
+    {
+     "who": "hero",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "hero",
+     "do": "eat",
+     "at": 0.02,
+     "item": "big_cookie",
+     "until": "w6"
+    },
+    {
+     "who": "hero",
+     "do": "grow",
+     "at": "w3+.12",
+     "to": 1.25
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "at": "w3+.12",
+     "face": "shock"
+    },
+    {
+     "who": "hero",
+     "do": "grow",
+     "at": "w7",
+     "to": 1.42
+    },
+    {
+     "who": "hero",
+     "do": "look",
+     "at": "w8",
+     "nod": 30
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "at": "w9",
+     "face": "joy"
+    },
+    {
+     "who": "hero",
+     "do": "grow",
+     "at": "w10",
+     "to": 1.55
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "ride": [
+      {
+       "at": 0,
+       "on": "hero",
+       "size": 0.62,
+       "az": -24,
+       "world_az": true,
+       "height": "chest"
+      },
+      {
+       "at": "w6",
+       "on": "hero",
+       "size": 0.55,
+       "az": -14,
+       "world_az": true,
+       "height": "chest"
+      },
+      {
+       "at": "w10",
+       "on": [
+        "hero"
+       ],
+       "size": 0.62,
+       "az": 8,
+       "world_az": true,
+       "height": "chest"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "My head bumped the ceiling!",
+   "set": "grandma_kitchen",
+   "place": {
+    "hero": [
+     0,
+     -1,
+     10
+    ]
+   },
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "jar",
+     "on": "table",
+     "x": 3.2,
+     "y": -5.4
+    },
+    {
+     "prop": "cookie_plate",
+     "name": "cookies",
+     "on": "table",
+     "x": -0.6,
+     "y": -5.2
+    }
+   ],
+   "do": [
+    {
+     "who": "hero",
+     "do": "grow",
+     "at": -1,
+     "to": 1.55
+    },
+    {
+     "who": "hero",
+     "do": "grow",
+     "at": "w0+.05",
+     "to": 2.08,
+     "dur": 0.42
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "at": "w2",
+     "face": "pain"
+    },
+    {
+     "who": "hero",
+     "do": "look",
+     "at": "w2",
+     "nod": 24
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "ride": [
+      {
+       "at": 0,
+       "on": "hero",
+       "size": 0.72,
+       "az": 24,
+       "world_az": true,
+       "el": -4
+      },
+      {
+       "at": "w2+.1",
+       "on": "hero",
+       "size": 0.74,
+       "az": 10,
+       "world_az": true,
+       "el": -13,
+       "face_y": 0.36
+      },
+      {
+       "at": "w4+.3",
+       "on": "hero",
+       "size": 0.7,
+       "az": 4,
+       "world_az": true,
+       "el": -12,
+       "face_y": 0.36
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w2+.02",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "Grandma asked, \"Is that my cookie?\" Then she ate one too.",
+   "set": "grandma_kitchen",
+   "place": {
+    "hero": [
+     -4.6,
+     -1.5,
+     -50
+    ],
+    "grandma": [
+     3.2,
+     1.4,
+     44
+    ]
+   },
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "jar",
+     "on": "table",
+     "x": 3.2,
+     "y": -5.4
+    },
+    {
+     "prop": "cookie_plate",
+     "name": "cookies",
+     "on": "table",
+     "x": -0.6,
+     "y": -5.2
+    }
+   ],
+   "do": [
+    {
+     "who": "hero",
+     "do": "grow",
+     "at": -1,
+     "to": 1.88
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "hero",
+     "do": "look",
+     "at": 0,
+     "nod": 22
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "grandma",
+     "do": "talk",
+     "at": "w2",
+     "until": "w5+.4",
+     "mood": "angry"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": "w6",
+     "face": "smirk"
+    },
+    {
+     "who": "grandma",
+     "do": "eat",
+     "at": "w7",
+     "item": "big_cookie",
+     "until": "w10"
+    },
+    {
+     "who": "grandma",
+     "do": "grow",
+     "at": "w10+.05",
+     "to": 1.3
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": "w10",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "ride": [
+      {
+       "at": 0,
+       "on": [
+        "hero",
+        "grandma"
+       ],
+       "size": 0.95,
+       "az": 12,
+       "world_az": true,
+       "el": 6
+      },
+      {
+       "at": "w2",
+       "on": "grandma",
+       "size": 0.62,
+       "az": 26,
+       "world_az": true,
+       "el": 17
+      },
+      {
+       "at": "w6",
+       "on": "grandma",
+       "size": 0.68,
+       "az": 30,
+       "world_az": true,
+       "el": 12
+      },
+      {
+       "at": "w10+.2",
+       "on": "grandma",
+       "size": 0.66,
+       "az": 22,
+       "world_az": true,
+       "el": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "We both grew and grew.",
+   "set": "grandma_kitchen",
+   "place": {
+    "hero": [
+     -4.4,
+     -1,
+     -6
+    ],
+    "grandma": [
+     4.4,
+     -1,
+     6
+    ]
+   },
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "jar",
+     "on": "table",
+     "x": 3.2,
+     "y": -5.4
+    },
+    {
+     "prop": "cookie_plate",
+     "name": "cookies",
+     "on": "table",
+     "x": -0.6,
+     "y": -5.2
+    }
+   ],
+   "do": [
+    {
+     "who": "hero",
+     "do": "grow",
+     "at": -1,
+     "to": 1.55
+    },
+    {
+     "who": "grandma",
+     "do": "grow",
+     "at": -1,
+     "to": 1.3
+    },
+    {
+     "who": "grandma",
+     "do": "grow",
+     "at": "w2",
+     "to": 1.6
+    },
+    {
+     "who": "hero",
+     "do": "grow",
+     "at": "w2+.08",
+     "to": 1.75
+    },
+    {
+     "who": "grandma",
+     "do": "grow",
+     "at": "w4",
+     "to": 1.88
+    },
+    {
+     "who": "hero",
+     "do": "grow",
+     "at": "w4+.06",
+     "to": 1.92
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "hero",
+     "do": "look",
+     "at": "w4",
+     "nod": 26
+    },
+    {
+     "who": "grandma",
+     "do": "look",
+     "at": "w4",
+     "nod": 26
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "ride": [
+      {
+       "at": 0,
+       "on": {
+        "x": 0,
+        "y": -1,
+        "w": 15,
+        "h": 10
+       },
+       "size": 0.5,
+       "az": -10,
+       "world_az": true,
+       "el": 2
+      },
+      {
+       "at": "w4",
+       "on": {
+        "x": 0,
+        "y": -1,
+        "w": 18,
+        "h": 11
+       },
+       "size": 0.5,
+       "az": 4,
+       "world_az": true,
+       "el": -4
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w2",
+     0.8
+    ],
+    [
+     "boing",
+     "w4",
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "Our elbows smashed the windows.",
+   "set": "cottage_yard",
+   "place": {
+    "hero": [
+     -6.7,
+     1.2,
+     0
+    ],
+    "grandma": [
+     6.7,
+     1.2,
+     0
+    ]
+   },
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "cottage",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "windows": "w2"
+    }
+   ],
+   "do": [
+    {
+     "who": "hero",
+     "do": "grow",
+     "at": -1,
+     "to": 2.0
+    },
+    {
+     "who": "grandma",
+     "do": "grow",
+     "at": -1,
+     "to": 2.0
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "at": 0,
+     "face": "worried",
+     "body": false
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "worried",
+     "body": false
+    },
+    {
+     "who": "hero",
+     "do": "pose",
+     "at": "w2-.12",
+     "pose": {
+      "rarm.raise": 4,
+      "larm.raise": 88
+     },
+     "keep": true
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "at": "w2-.12",
+     "pose": {
+      "larm.raise": 4,
+      "rarm.raise": 88
+     },
+     "keep": true
+    },
+    {
+     "who": "hero",
+     "do": "grow",
+     "at": "w2-.02",
+     "to": 2.35,
+     "dur": 0.14
+    },
+    {
+     "who": "grandma",
+     "do": "grow",
+     "at": "w2-.02",
+     "to": 2.35,
+     "dur": 0.14
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "at": "w2",
+     "face": "scream",
+     "body": false
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": "w2",
+     "face": "scream",
+     "body": false
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "ride": [
+      {
+       "at": 0,
+       "on": {
+        "x": 0,
+        "y": 8,
+        "w": 20,
+        "h": 20
+       },
+       "size": 0.6,
+       "az": -16,
+       "world_az": true,
+       "el": 6
+      },
+      {
+       "at": "w2",
+       "on": {
+        "x": 0,
+        "y": 8,
+        "w": 28,
+        "h": 20
+       },
+       "size": 0.52,
+       "az": -6,
+       "world_az": true,
+       "el": 5
+      },
+      {
+       "at": "w4+.4",
+       "on": {
+        "x": 0,
+        "y": 8,
+        "w": 29,
+        "h": 20
+       },
+       "size": 0.5,
+       "az": 4,
+       "world_az": true,
+       "el": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "CRACK! The roof popped off.",
+   "set": "cottage_yard",
+   "place": {
+    "hero": [
+     -6.1,
+     1.2,
+     0
+    ],
+    "grandma": [
+     6.1,
+     1.2,
+     0
+    ]
+   },
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "cottage",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "windows": -2,
+     "roof": "w0",
+     "walls": "w2"
+    }
+   ],
+   "do": [
+    {
+     "who": "hero",
+     "do": "grow",
+     "at": -1,
+     "to": 2.35
+    },
+    {
+     "who": "grandma",
+     "do": "grow",
+     "at": -1,
+     "to": 2.35
+    },
+    {
+     "who": "hero",
+     "do": "grow",
+     "at": "w0+.03",
+     "to": 2.75,
+     "dur": 0.3
+    },
+    {
+     "who": "grandma",
+     "do": "grow",
+     "at": "w0+.03",
+     "to": 2.75,
+     "dur": 0.3
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "ride": [
+      {
+       "at": 0,
+       "on": {
+        "x": 0,
+        "y": 4,
+        "w": 24,
+        "h": 28
+       },
+       "size": 0.6,
+       "az": 8,
+       "world_az": true,
+       "el": 4
+      },
+      {
+       "at": "w2",
+       "on": {
+        "x": 0,
+        "y": 4,
+        "w": 26,
+        "h": 32
+       },
+       "size": 0.6,
+       "az": 12,
+       "world_az": true,
+       "el": 3
+      },
+      {
+       "at": "w4+.3",
+       "on": {
+        "x": 0,
+        "y": 4,
+        "w": 24,
+        "h": 26
+       },
+       "size": 0.6,
+       "az": 18,
+       "world_az": true,
+       "el": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Grandma looked down and said, \"Who wants milk?\"",
+   "set": "cottage_yard",
+   "place": {
+    "hero": [
+     -7.4,
+     1.2,
+     -14
+    ],
+    "grandma": [
+     5.6,
+     1.2,
+     0
+    ],
+    "mia": [
+     -1.2,
+     16.5,
+     160
+    ],
+    "ben": [
+     -9.5,
+     17.5,
+     200
+    ]
+   },
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "cottage",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "windows": -4,
+     "roof": -3,
+     "walls": -2.5
+    }
+   ],
+   "do": [
+    {
+     "who": "hero",
+     "do": "grow",
+     "at": -1,
+     "to": 2.75
+    },
+    {
+     "who": "grandma",
+     "do": "grow",
+     "at": -1,
+     "to": 2.75
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "grandma",
+     "do": "look",
+     "at": "w1",
+     "nod": 26
+    },
+    {
+     "who": "grandma",
+     "do": "hold",
+     "at": "w5-.1",
+     "item": "milk_carton"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": "w5",
+     "face": "joy"
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "at": "w6",
+     "face": "sus"
+    },
+    {
+     "who": "mia",
+     "do": "look",
+     "at": 0,
+     "nod": -30
+    },
+    {
+     "who": "ben",
+     "do": "look",
+     "at": 0,
+     "nod": -30
+    },
+    {
+     "who": "mia",
+     "do": "jump",
+     "at": "w7",
+     "height": 2
+    },
+    {
+     "who": "ben",
+     "do": "jump",
+     "at": "w7+.1",
+     "height": 2
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "ride": [
+      {
+       "at": 0,
+       "on": "grandma",
+       "size": 1.0,
+       "az": 6,
+       "world_az": true,
+       "el": -9
+      },
+      {
+       "at": "w5-.1",
+       "on": "grandma",
+       "size": 0.62,
+       "az": 2,
+       "world_az": true,
+       "el": -9
+      },
+      {
+       "at": "w7+.45",
+       "on": {
+        "x": 0,
+        "y": 6,
+        "w": 27,
+        "h": 20
+       },
+       "size": 0.52,
+       "az": -4,
+       "world_az": true,
+       "el": 1
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

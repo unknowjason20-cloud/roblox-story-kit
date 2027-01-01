@@ -1,0 +1,21 @@
+{
+  "voice": {
+    "provider": "edge",
+    "speed": 1.0,
+    "edge_voice": "en-US-BrianNeural",
+    "edge_higher": 1.26,
+    "kokoro_voice": "am_puck",
+    "kokoro_higher": 1.0,
+    "elevenlabs_voice": "pNInz6obpgDQGcFmaJgB",
+    "elevenlabs_model": "eleven_v3",
+    "elevenlabs_higher": 1.34,
+    "elevenlabs_tempo": 1.11
+  },
+  "main_character": "jax",
+  "music": "music/town_music.mp3",
+  "music_db": 14,
+  "huss": false,
+  "blender": "",
+  "render_jobs": 2,
+  "gpu_backend": ""
+}
